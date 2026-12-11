@@ -145,9 +145,11 @@ h3{font-size:21px;line-height:1.25}
 p{margin:0 0 1em}
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
-.hero{background:var(--navy);color:#fff;padding-bottom:0}
-:root[data-theme=dark] .hero{background:var(--night)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .hero{background:var(--night)}}
+.hero,.career{background:var(--navy);color:#fff}
+.career{padding-bottom:0}
+.career h2{color:#fff}
+:root[data-theme=dark] :is(.hero,.career){background:var(--night)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(.hero,.career){background:var(--night)}}
 nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 28px;margin-bottom:clamp(36px,6vw,80px)}
 nav .home{font-weight:700;text-decoration:none;font-size:17px}
 nav ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
@@ -172,7 +174,7 @@ img{max-width:100%}
 .btn.ghost{color:#fff}
 .btn:hover{filter:brightness(1.08)}
 .btn:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.steps{list-style:none;padding:0;margin-bottom:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:end;margin-top:clamp(40px,6vw,72px);height:clamp(300px,34vw,380px)}
+.steps{list-style:none;padding:0;margin-bottom:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:end;margin-top:clamp(24px,4vw,48px);height:clamp(300px,34vw,380px)}
 .step{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
 .step .t{padding:0 4px 12px;font-size:14px;line-height:1.35;color:#d9d7e0}
 .step .t strong{display:block;color:#fff;font-size:16px;margin-bottom:2px;white-space:nowrap}
@@ -292,14 +294,6 @@ dl div{grid-template-columns:minmax(0,1fr)}
         </div>
       </div>
     </div>
-    <ol class="steps" aria-label="Urapolku">
-      <li class="step"><div class="t"><strong>2013</strong>Witrafin perustaja ja toimitusjohtaja</div><div class="b" style="height:16%"></div></li>
-      <li class="step"><div class="t"><strong>2015</strong>Damnation Hub -startupyhteisön perustaja</div><div class="b" style="height:29%"></div></li>
-      <li class="step"><div class="t"><strong>2018</strong>Kansainvälinen myynti, SansOx ja Parktech</div><div class="b" style="height:42%"></div></li>
-      <li class="step"><div class="t"><strong>2021</strong>Marvel Consulting Groupin toimitusjohtaja ja osakas</div><div class="b" style="height:55%"></div></li>
-      <li class="step"><div class="t"><strong>2025</strong>Loom Oy:n osto ja fuusio</div><div class="b" style="height:68%"></div></li>
-      <li class="step"><div class="t"><strong>2025</strong>Haaga-Helian Vuoden alumni</div><div class="b" style="height:81%"></div></li>
-    </ol>
   </div>
 </header>
 
@@ -364,6 +358,20 @@ dl div{grid-template-columns:minmax(0,1fr)}
         <div><b>1 päivä</b><span>tyypillinen aika löytää sopiva konsultti</span></div>
         <div><b>NPS 78</b><span>asiakkailta ja kumppaneilta</span></div>
       </div>
+    </div>
+  </section>
+
+  <section class="band career" id="urapolku">
+    <div class="wrap">
+      <h2>Urapolku</h2>
+      <ol class="steps" aria-label="Urapolku">
+        <li class="step"><div class="t"><strong>2013</strong>Witrafin perustaja ja toimitusjohtaja</div><div class="b" style="height:16%"></div></li>
+        <li class="step"><div class="t"><strong>2015</strong>Damnation Hub -startupyhteisön perustaja</div><div class="b" style="height:29%"></div></li>
+        <li class="step"><div class="t"><strong>2018</strong>Kansainvälinen myynti, SansOx ja Parktech</div><div class="b" style="height:42%"></div></li>
+        <li class="step"><div class="t"><strong>2021</strong>Marvel Consulting Groupin toimitusjohtaja ja osakas</div><div class="b" style="height:55%"></div></li>
+        <li class="step"><div class="t"><strong>2025</strong>Loom Oy:n osto ja fuusio</div><div class="b" style="height:68%"></div></li>
+        <li class="step"><div class="t"><strong>2025</strong>Haaga-Helian Vuoden alumni</div><div class="b" style="height:81%"></div></li>
+      </ol>
     </div>
   </section>
 
